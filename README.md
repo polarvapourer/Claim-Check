@@ -40,7 +40,7 @@ $env:CLAIMCHECK_MODEL = "llama3.1:8b"
 ## Setup
 
 ```
-git clone <this repository's URL>
+git clone https://github.com/polarvapourer/Claim-Check.git
 cd claim-check
 python test_parsing.py
 ```
@@ -90,4 +90,4 @@ Sahar, A., Assaf, H., Amir, O. and Ziser, Y. (2026). Language models reject clai
 
 ## License
 
-MIT. See the `LICENSE` file.
+MIT. See the [`LICENSE`](https://github.com/polarvapourer/Claim-Check/blob/main/LICENSE) file.
