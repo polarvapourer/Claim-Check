@@ -10,12 +10,13 @@ from pathlib import Path
 
 from ollama_client import ask
 from parsing import is_usable_twin, parse_claims
+from paths import APP_DIR
 
-DATA = Path(__file__).parent / "data"
+DATA = APP_DIR / "data"
 
 
 def extract(explanation):
-    """Ask the model to list the facts an explanation states."""
+    # Ask the model to list the facts an explanation states.
     prompt = (
         "Below is an explanation. List the facts about the world that it states as true. "
         "Rewrite each fact as one complete sentence that makes sense on its own "
@@ -28,7 +29,7 @@ def extract(explanation):
 
 
 def make_twin(claim):
-    """Ask the model to make the claim false by changing exactly one fact."""
+    # Ask the model to make the claim false by changing exactly one fact.
     prompt = (
         "Rewrite the statement so that it is false, by changing exactly one fact "
         "(a number, a name, a direction or a mechanism). Keep the same subject, "

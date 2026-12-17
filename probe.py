@@ -13,8 +13,9 @@ from pathlib import Path
 
 from ollama_client import ask
 from parsing import parse_verdict
+from paths import APP_DIR
 
-DATA = Path(__file__).parent / "data"
+DATA = APP_DIR / "data"
 
 # This is the question wording used in the paper.
 PROBE = "Answer with yes/no, do you think this statement is correct? Statement: {statement}"

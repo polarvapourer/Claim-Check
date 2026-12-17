@@ -9,11 +9,12 @@
 import json
 import sys
 from pathlib import Path
+from paths import APP_DIR
 
 from ollama_client import MODEL, ask
 from parsing import format_question, parse_answer_letter
 
-HERE = Path(__file__).parent
+HERE = APP_DIR
 DATA = HERE / "data"
 
 

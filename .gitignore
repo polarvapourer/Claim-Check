@@ -8,3 +8,7 @@ out/
 target/
 *.log
 data/
+dist/
+build/
+*.spec
+*.zip

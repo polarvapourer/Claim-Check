@@ -9,7 +9,9 @@ import csv
 import json
 from pathlib import Path
 
-DATA = Path(__file__).parent / "data"
+from paths import APP_DIR
+
+DATA = APP_DIR / "data"
 
 
 def percent(part, whole):
