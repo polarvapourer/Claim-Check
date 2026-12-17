@@ -4,6 +4,11 @@ A small experiment that tests whether a language model still agrees with the cla
 
 The idea comes from Admoni, S., Hallak, A., Amir, O. and Ziser, Y. (2026), "Language Models Reject Claims Made in Their Own Explanations", arXiv:2612.22117. That paper is a preprint and has not been peer reviewed. This project is a small hands-on version of the idea, not a reproduction of the paper.
 
+## Downloads
+
+- [Download Claim-Check V1.0.0 for Windows](https://github.com/polarvapourer/Claim-Check/releases/download/v1.0.0/Claim-Check-V1.0.0-windows.zip)
+- [View the latest release](https://github.com/polarvapourer/Claim-Check/releases/latest)
+
 ## What it does
 
 1. Asks a local model 20 school-level science questions and saves its explanations.
