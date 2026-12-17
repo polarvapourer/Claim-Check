@@ -41,7 +41,7 @@ $env:CLAIMCHECK_MODEL = "llama3.1:8b"
 
 ```
 git clone https://github.com/polarvapourer/Claim-Check.git
-cd claim-check
+cd Claim-Check
 python test_parsing.py
 ```
 
